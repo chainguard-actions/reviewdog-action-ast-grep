@@ -55,6 +55,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.70.0 | [`v1.70.0`](https://github.com/chainguard-actions/reviewdog-action-ast-grep/tree/v1.70.0) | [`2dd9c58`](https://github.com/reviewdog/action-ast-grep/commit/2dd9c5833dcc11d89df3dc86519c59a53f67d81a) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-ast-grep/blob/v1.70.0/HARDENING.md) |
 | v1.70.1 | [`v1.70.1`](https://github.com/chainguard-actions/reviewdog-action-ast-grep/tree/v1.70.1) | [`36e25e6`](https://github.com/reviewdog/action-ast-grep/commit/36e25e6a24813104073b57720e3cca2f58877e66) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-ast-grep/blob/v1.70.1/HARDENING.md) |
 | v1.70.2 | [`v1.70.2`](https://github.com/chainguard-actions/reviewdog-action-ast-grep/tree/v1.70.2) | [`8dad831`](https://github.com/reviewdog/action-ast-grep/commit/8dad831bb760795df44474dfe624bd6584e2ab22) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-ast-grep/blob/v1.70.2/HARDENING.md) |
+| v1.70.3 | [`v1.70.3`](https://github.com/chainguard-actions/reviewdog-action-ast-grep/tree/v1.70.3) | [`5c737c6`](https://github.com/reviewdog/action-ast-grep/commit/5c737c61e23cb4f410996cf0bec145773c16b21d) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-ast-grep/blob/v1.70.3/HARDENING.md) |
 
 ## Privacy
 
